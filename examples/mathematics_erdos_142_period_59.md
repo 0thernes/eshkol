@@ -32,3 +32,5 @@ For a set of size `t`, its 59 cyclic windows of length 28 contain each occupied 
 The program branches on including or skipping each position in increasing order. Including a site updates the count of occupied pairs that would make each remaining site illegal. The table covers the new site's three possible roles in a progression and every allowed step. The search discards branches that cannot reach the target or fill the window quota. Zero completions at 17 rules out every larger set by taking a 17-point subset. The attainable target 16 provides a positive control.
 
 Erdős problem 142 asks for an asymptotic formula for progression-free subsets of ordinary integer intervals. This program checks one period and one bounded range of steps. [Problem statement](https://www.erdosproblems.com/142)
+
+The [full census through period 127](erdos_142_periods/README.md) includes the exhaustive search, a Python reference, and a Lean proof of the density-2/7 construction.
